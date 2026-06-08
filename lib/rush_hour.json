@@ -1,0 +1,2349 @@
+{
+  "levels": [
+    {
+      "level_id": 1,
+      "difficulty": "easy",
+      "min_moves": 4,
+      "vehicles": [
+        {
+          "id": "red_car",
+          "type": "car",
+          "orientation": "H",
+          "row": 2,
+          "col": 0
+        },
+        {
+          "id": "car_1",
+          "type": "car",
+          "orientation": "V",
+          "row": 1,
+          "col": 3
+        },
+        {
+          "id": "car_2",
+          "type": "car",
+          "orientation": "V",
+          "row": 3,
+          "col": 4
+        },
+        {
+          "id": "car_3",
+          "type": "car",
+          "orientation": "V",
+          "row": 2,
+          "col": 5
+        },
+        {
+          "id": "car_4",
+          "type": "car",
+          "orientation": "H",
+          "row": 5,
+          "col": 3
+        },
+        {
+          "id": "car_5",
+          "type": "car",
+          "orientation": "H",
+          "row": 4,
+          "col": 1
+        },
+        {
+          "id": "car_6",
+          "type": "car",
+          "orientation": "V",
+          "row": 3,
+          "col": 3
+        },
+        {
+          "id": "car_7",
+          "type": "car",
+          "orientation": "V",
+          "row": 2,
+          "col": 2
+        },
+        {
+          "id": "car_8",
+          "type": "car",
+          "orientation": "V",
+          "row": 4,
+          "col": 5
+        }
+      ]
+    },
+    {
+      "level_id": 2,
+      "difficulty": "easy",
+      "min_moves": 4,
+      "vehicles": [
+        {
+          "id": "red_car",
+          "type": "car",
+          "orientation": "H",
+          "row": 2,
+          "col": 0
+        },
+        {
+          "id": "car_1",
+          "type": "car",
+          "orientation": "V",
+          "row": 1,
+          "col": 3
+        },
+        {
+          "id": "car_2",
+          "type": "car",
+          "orientation": "H",
+          "row": 0,
+          "col": 1
+        },
+        {
+          "id": "car_3",
+          "type": "car",
+          "orientation": "V",
+          "row": 3,
+          "col": 2
+        },
+        {
+          "id": "truck_4",
+          "type": "truck",
+          "orientation": "V",
+          "row": 2,
+          "col": 4
+        },
+        {
+          "id": "car_5",
+          "type": "car",
+          "orientation": "H",
+          "row": 5,
+          "col": 4
+        }
+      ]
+    },
+    {
+      "level_id": 3,
+      "difficulty": "easy",
+      "min_moves": 4,
+      "vehicles": [
+        {
+          "id": "red_car",
+          "type": "car",
+          "orientation": "H",
+          "row": 2,
+          "col": 0
+        },
+        {
+          "id": "car_1",
+          "type": "car",
+          "orientation": "V",
+          "row": 1,
+          "col": 4
+        },
+        {
+          "id": "car_2",
+          "type": "car",
+          "orientation": "V",
+          "row": 4,
+          "col": 2
+        },
+        {
+          "id": "truck_3",
+          "type": "truck",
+          "orientation": "V",
+          "row": 2,
+          "col": 5
+        },
+        {
+          "id": "car_4",
+          "type": "car",
+          "orientation": "V",
+          "row": 2,
+          "col": 3
+        },
+        {
+          "id": "car_5",
+          "type": "car",
+          "orientation": "H",
+          "row": 0,
+          "col": 2
+        },
+        {
+          "id": "car_6",
+          "type": "car",
+          "orientation": "H",
+          "row": 3,
+          "col": 1
+        },
+        {
+          "id": "car_7",
+          "type": "car",
+          "orientation": "H",
+          "row": 5,
+          "col": 0
+        }
+      ]
+    },
+    {
+      "level_id": 4,
+      "difficulty": "easy",
+      "min_moves": 4,
+      "vehicles": [
+        {
+          "id": "red_car",
+          "type": "car",
+          "orientation": "H",
+          "row": 2,
+          "col": 0
+        },
+        {
+          "id": "car_1",
+          "type": "car",
+          "orientation": "V",
+          "row": 3,
+          "col": 0
+        },
+        {
+          "id": "car_2",
+          "type": "car",
+          "orientation": "V",
+          "row": 0,
+          "col": 2
+        },
+        {
+          "id": "car_3",
+          "type": "car",
+          "orientation": "V",
+          "row": 4,
+          "col": 1
+        },
+        {
+          "id": "car_4",
+          "type": "car",
+          "orientation": "H",
+          "row": 4,
+          "col": 2
+        },
+        {
+          "id": "car_5",
+          "type": "car",
+          "orientation": "H",
+          "row": 3,
+          "col": 1
+        },
+        {
+          "id": "truck_6",
+          "type": "truck",
+          "orientation": "V",
+          "row": 0,
+          "col": 4
+        },
+        {
+          "id": "car_7",
+          "type": "car",
+          "orientation": "V",
+          "row": 0,
+          "col": 0
+        },
+        {
+          "id": "car_8",
+          "type": "car",
+          "orientation": "V",
+          "row": 1,
+          "col": 5
+        },
+        {
+          "id": "car_9",
+          "type": "car",
+          "orientation": "V",
+          "row": 3,
+          "col": 5
+        },
+        {
+          "id": "car_10",
+          "type": "car",
+          "orientation": "V",
+          "row": 1,
+          "col": 3
+        },
+        {
+          "id": "car_11",
+          "type": "car",
+          "orientation": "H",
+          "row": 5,
+          "col": 2
+        }
+      ]
+    },
+    {
+      "level_id": 5,
+      "difficulty": "easy",
+      "min_moves": 6,
+      "vehicles": [
+        {
+          "id": "red_car",
+          "type": "car",
+          "orientation": "H",
+          "row": 2,
+          "col": 1
+        },
+        {
+          "id": "car_1",
+          "type": "car",
+          "orientation": "V",
+          "row": 1,
+          "col": 3
+        },
+        {
+          "id": "car_2",
+          "type": "car",
+          "orientation": "V",
+          "row": 0,
+          "col": 5
+        },
+        {
+          "id": "car_3",
+          "type": "car",
+          "orientation": "V",
+          "row": 3,
+          "col": 1
+        },
+        {
+          "id": "car_4",
+          "type": "car",
+          "orientation": "V",
+          "row": 2,
+          "col": 0
+        },
+        {
+          "id": "truck_5",
+          "type": "truck",
+          "orientation": "V",
+          "row": 2,
+          "col": 5
+        },
+        {
+          "id": "truck_6",
+          "type": "truck",
+          "orientation": "H",
+          "row": 3,
+          "col": 2
+        },
+        {
+          "id": "car_7",
+          "type": "car",
+          "orientation": "V",
+          "row": 0,
+          "col": 0
+        },
+        {
+          "id": "car_8",
+          "type": "car",
+          "orientation": "H",
+          "row": 0,
+          "col": 3
+        },
+        {
+          "id": "truck_9",
+          "type": "truck",
+          "orientation": "H",
+          "row": 5,
+          "col": 2
+        },
+        {
+          "id": "car_10",
+          "type": "car",
+          "orientation": "V",
+          "row": 0,
+          "col": 1
+        },
+        {
+          "id": "car_11",
+          "type": "car",
+          "orientation": "V",
+          "row": 0,
+          "col": 2
+        }
+      ]
+    },
+    {
+      "level_id": 6,
+      "difficulty": "medium",
+      "min_moves": 6,
+      "vehicles": [
+        {
+          "id": "red_car",
+          "type": "car",
+          "orientation": "H",
+          "row": 2,
+          "col": 0
+        },
+        {
+          "id": "car_1",
+          "type": "car",
+          "orientation": "V",
+          "row": 1,
+          "col": 3
+        },
+        {
+          "id": "car_2",
+          "type": "car",
+          "orientation": "H",
+          "row": 5,
+          "col": 3
+        },
+        {
+          "id": "car_3",
+          "type": "car",
+          "orientation": "H",
+          "row": 4,
+          "col": 4
+        },
+        {
+          "id": "truck_4",
+          "type": "truck",
+          "orientation": "V",
+          "row": 1,
+          "col": 2
+        },
+        {
+          "id": "car_5",
+          "type": "car",
+          "orientation": "H",
+          "row": 0,
+          "col": 1
+        },
+        {
+          "id": "truck_6",
+          "type": "truck",
+          "orientation": "V",
+          "row": 0,
+          "col": 5
+        },
+        {
+          "id": "car_7",
+          "type": "car",
+          "orientation": "H",
+          "row": 5,
+          "col": 0
+        },
+        {
+          "id": "car_8",
+          "type": "car",
+          "orientation": "H",
+          "row": 3,
+          "col": 4
+        },
+        {
+          "id": "car_9",
+          "type": "car",
+          "orientation": "H",
+          "row": 1,
+          "col": 0
+        }
+      ]
+    },
+    {
+      "level_id": 7,
+      "difficulty": "medium",
+      "min_moves": 6,
+      "vehicles": [
+        {
+          "id": "red_car",
+          "type": "car",
+          "orientation": "H",
+          "row": 2,
+          "col": 1
+        },
+        {
+          "id": "car_1",
+          "type": "car",
+          "orientation": "V",
+          "row": 4,
+          "col": 3
+        },
+        {
+          "id": "car_2",
+          "type": "car",
+          "orientation": "V",
+          "row": 4,
+          "col": 1
+        },
+        {
+          "id": "car_3",
+          "type": "car",
+          "orientation": "H",
+          "row": 4,
+          "col": 4
+        },
+        {
+          "id": "car_4",
+          "type": "car",
+          "orientation": "V",
+          "row": 1,
+          "col": 0
+        },
+        {
+          "id": "car_5",
+          "type": "car",
+          "orientation": "V",
+          "row": 0,
+          "col": 4
+        },
+        {
+          "id": "car_6",
+          "type": "car",
+          "orientation": "H",
+          "row": 0,
+          "col": 2
+        },
+        {
+          "id": "car_7",
+          "type": "car",
+          "orientation": "H",
+          "row": 3,
+          "col": 3
+        },
+        {
+          "id": "truck_8",
+          "type": "truck",
+          "orientation": "V",
+          "row": 0,
+          "col": 5
+        }
+      ]
+    },
+    {
+      "level_id": 8,
+      "difficulty": "medium",
+      "min_moves": 6,
+      "vehicles": [
+        {
+          "id": "red_car",
+          "type": "car",
+          "orientation": "H",
+          "row": 2,
+          "col": 1
+        },
+        {
+          "id": "truck_1",
+          "type": "truck",
+          "orientation": "V",
+          "row": 2,
+          "col": 4
+        },
+        {
+          "id": "truck_2",
+          "type": "truck",
+          "orientation": "H",
+          "row": 1,
+          "col": 3
+        },
+        {
+          "id": "truck_3",
+          "type": "truck",
+          "orientation": "V",
+          "row": 2,
+          "col": 5
+        },
+        {
+          "id": "car_4",
+          "type": "car",
+          "orientation": "V",
+          "row": 0,
+          "col": 0
+        },
+        {
+          "id": "truck_5",
+          "type": "truck",
+          "orientation": "H",
+          "row": 4,
+          "col": 1
+        },
+        {
+          "id": "car_6",
+          "type": "car",
+          "orientation": "H",
+          "row": 5,
+          "col": 3
+        },
+        {
+          "id": "car_7",
+          "type": "car",
+          "orientation": "H",
+          "row": 0,
+          "col": 3
+        },
+        {
+          "id": "car_8",
+          "type": "car",
+          "orientation": "V",
+          "row": 2,
+          "col": 3
+        }
+      ]
+    },
+    {
+      "level_id": 9,
+      "difficulty": "medium",
+      "min_moves": 7,
+      "vehicles": [
+        {
+          "id": "red_car",
+          "type": "car",
+          "orientation": "H",
+          "row": 2,
+          "col": 1
+        },
+        {
+          "id": "car_1",
+          "type": "car",
+          "orientation": "V",
+          "row": 2,
+          "col": 4
+        },
+        {
+          "id": "car_2",
+          "type": "car",
+          "orientation": "V",
+          "row": 4,
+          "col": 1
+        },
+        {
+          "id": "car_3",
+          "type": "car",
+          "orientation": "V",
+          "row": 3,
+          "col": 2
+        },
+        {
+          "id": "truck_4",
+          "type": "truck",
+          "orientation": "V",
+          "row": 0,
+          "col": 5
+        },
+        {
+          "id": "car_5",
+          "type": "car",
+          "orientation": "V",
+          "row": 2,
+          "col": 0
+        },
+        {
+          "id": "car_6",
+          "type": "car",
+          "orientation": "H",
+          "row": 1,
+          "col": 2
+        },
+        {
+          "id": "car_7",
+          "type": "car",
+          "orientation": "H",
+          "row": 5,
+          "col": 4
+        },
+        {
+          "id": "truck_8",
+          "type": "truck",
+          "orientation": "H",
+          "row": 4,
+          "col": 3
+        }
+      ]
+    },
+    {
+      "level_id": 10,
+      "difficulty": "medium",
+      "min_moves": 8,
+      "vehicles": [
+        {
+          "id": "red_car",
+          "type": "car",
+          "orientation": "H",
+          "row": 2,
+          "col": 1
+        },
+        {
+          "id": "truck_1",
+          "type": "truck",
+          "orientation": "V",
+          "row": 2,
+          "col": 4
+        },
+        {
+          "id": "car_2",
+          "type": "car",
+          "orientation": "V",
+          "row": 2,
+          "col": 3
+        },
+        {
+          "id": "car_3",
+          "type": "car",
+          "orientation": "V",
+          "row": 4,
+          "col": 0
+        },
+        {
+          "id": "car_4",
+          "type": "car",
+          "orientation": "H",
+          "row": 0,
+          "col": 1
+        },
+        {
+          "id": "car_5",
+          "type": "car",
+          "orientation": "H",
+          "row": 5,
+          "col": 2
+        },
+        {
+          "id": "car_6",
+          "type": "car",
+          "orientation": "V",
+          "row": 2,
+          "col": 0
+        },
+        {
+          "id": "car_7",
+          "type": "car",
+          "orientation": "H",
+          "row": 5,
+          "col": 4
+        },
+        {
+          "id": "truck_8",
+          "type": "truck",
+          "orientation": "V",
+          "row": 0,
+          "col": 5
+        }
+      ]
+    },
+    {
+      "level_id": 11,
+      "difficulty": "hard",
+      "min_moves": 8,
+      "vehicles": [
+        {
+          "id": "red_car",
+          "type": "car",
+          "orientation": "H",
+          "row": 2,
+          "col": 0
+        },
+        {
+          "id": "car_1",
+          "type": "car",
+          "orientation": "H",
+          "row": 3,
+          "col": 2
+        },
+        {
+          "id": "car_2",
+          "type": "car",
+          "orientation": "V",
+          "row": 3,
+          "col": 0
+        },
+        {
+          "id": "car_3",
+          "type": "car",
+          "orientation": "H",
+          "row": 4,
+          "col": 4
+        },
+        {
+          "id": "truck_4",
+          "type": "truck",
+          "orientation": "V",
+          "row": 0,
+          "col": 4
+        },
+        {
+          "id": "car_5",
+          "type": "car",
+          "orientation": "V",
+          "row": 0,
+          "col": 2
+        },
+        {
+          "id": "car_6",
+          "type": "car",
+          "orientation": "H",
+          "row": 4,
+          "col": 2
+        },
+        {
+          "id": "car_7",
+          "type": "car",
+          "orientation": "H",
+          "row": 5,
+          "col": 0
+        },
+        {
+          "id": "car_8",
+          "type": "car",
+          "orientation": "H",
+          "row": 5,
+          "col": 3
+        },
+        {
+          "id": "car_9",
+          "type": "car",
+          "orientation": "V",
+          "row": 2,
+          "col": 5
+        }
+      ]
+    },
+    {
+      "level_id": 12,
+      "difficulty": "hard",
+      "min_moves": 9,
+      "vehicles": [
+        {
+          "id": "red_car",
+          "type": "car",
+          "orientation": "H",
+          "row": 2,
+          "col": 0
+        },
+        {
+          "id": "truck_1",
+          "type": "truck",
+          "orientation": "V",
+          "row": 1,
+          "col": 2
+        },
+        {
+          "id": "car_2",
+          "type": "car",
+          "orientation": "V",
+          "row": 0,
+          "col": 5
+        },
+        {
+          "id": "car_3",
+          "type": "car",
+          "orientation": "V",
+          "row": 3,
+          "col": 0
+        },
+        {
+          "id": "car_4",
+          "type": "car",
+          "orientation": "V",
+          "row": 1,
+          "col": 4
+        },
+        {
+          "id": "car_5",
+          "type": "car",
+          "orientation": "H",
+          "row": 3,
+          "col": 3
+        },
+        {
+          "id": "truck_6",
+          "type": "truck",
+          "orientation": "H",
+          "row": 4,
+          "col": 1
+        },
+        {
+          "id": "car_7",
+          "type": "car",
+          "orientation": "V",
+          "row": 4,
+          "col": 5
+        },
+        {
+          "id": "car_8",
+          "type": "car",
+          "orientation": "V",
+          "row": 0,
+          "col": 0
+        },
+        {
+          "id": "car_9",
+          "type": "car",
+          "orientation": "V",
+          "row": 0,
+          "col": 1
+        }
+      ]
+    },
+    {
+      "level_id": 13,
+      "difficulty": "hard",
+      "min_moves": 9,
+      "vehicles": [
+        {
+          "id": "red_car",
+          "type": "car",
+          "orientation": "H",
+          "row": 2,
+          "col": 0
+        },
+        {
+          "id": "car_1",
+          "type": "car",
+          "orientation": "V",
+          "row": 2,
+          "col": 2
+        },
+        {
+          "id": "truck_2",
+          "type": "truck",
+          "orientation": "H",
+          "row": 1,
+          "col": 3
+        },
+        {
+          "id": "car_3",
+          "type": "car",
+          "orientation": "H",
+          "row": 1,
+          "col": 1
+        },
+        {
+          "id": "car_4",
+          "type": "car",
+          "orientation": "V",
+          "row": 3,
+          "col": 1
+        },
+        {
+          "id": "car_5",
+          "type": "car",
+          "orientation": "H",
+          "row": 4,
+          "col": 2
+        },
+        {
+          "id": "car_6",
+          "type": "car",
+          "orientation": "H",
+          "row": 0,
+          "col": 2
+        },
+        {
+          "id": "car_7",
+          "type": "car",
+          "orientation": "V",
+          "row": 2,
+          "col": 5
+        },
+        {
+          "id": "car_8",
+          "type": "car",
+          "orientation": "V",
+          "row": 4,
+          "col": 5
+        },
+        {
+          "id": "car_9",
+          "type": "car",
+          "orientation": "V",
+          "row": 2,
+          "col": 4
+        },
+        {
+          "id": "car_10",
+          "type": "car",
+          "orientation": "H",
+          "row": 0,
+          "col": 0
+        }
+      ]
+    },
+    {
+      "level_id": 14,
+      "difficulty": "hard",
+      "min_moves": 9,
+      "vehicles": [
+        {
+          "id": "red_car",
+          "type": "car",
+          "orientation": "H",
+          "row": 2,
+          "col": 0
+        },
+        {
+          "id": "car_1",
+          "type": "car",
+          "orientation": "V",
+          "row": 1,
+          "col": 3
+        },
+        {
+          "id": "truck_2",
+          "type": "truck",
+          "orientation": "V",
+          "row": 1,
+          "col": 4
+        },
+        {
+          "id": "car_3",
+          "type": "car",
+          "orientation": "V",
+          "row": 2,
+          "col": 5
+        },
+        {
+          "id": "car_4",
+          "type": "car",
+          "orientation": "H",
+          "row": 0,
+          "col": 3
+        },
+        {
+          "id": "car_5",
+          "type": "car",
+          "orientation": "H",
+          "row": 4,
+          "col": 1
+        },
+        {
+          "id": "car_6",
+          "type": "car",
+          "orientation": "H",
+          "row": 0,
+          "col": 1
+        },
+        {
+          "id": "car_7",
+          "type": "car",
+          "orientation": "H",
+          "row": 5,
+          "col": 0
+        },
+        {
+          "id": "car_8",
+          "type": "car",
+          "orientation": "H",
+          "row": 5,
+          "col": 4
+        },
+        {
+          "id": "car_9",
+          "type": "car",
+          "orientation": "V",
+          "row": 4,
+          "col": 3
+        },
+        {
+          "id": "car_10",
+          "type": "car",
+          "orientation": "V",
+          "row": 2,
+          "col": 2
+        },
+        {
+          "id": "car_11",
+          "type": "car",
+          "orientation": "H",
+          "row": 3,
+          "col": 0
+        }
+      ]
+    },
+    {
+      "level_id": 15,
+      "difficulty": "hard",
+      "min_moves": 10,
+      "vehicles": [
+        {
+          "id": "red_car",
+          "type": "car",
+          "orientation": "H",
+          "row": 2,
+          "col": 1
+        },
+        {
+          "id": "car_1",
+          "type": "car",
+          "orientation": "V",
+          "row": 1,
+          "col": 3
+        },
+        {
+          "id": "car_2",
+          "type": "car",
+          "orientation": "V",
+          "row": 2,
+          "col": 5
+        },
+        {
+          "id": "car_3",
+          "type": "car",
+          "orientation": "V",
+          "row": 3,
+          "col": 3
+        },
+        {
+          "id": "car_4",
+          "type": "car",
+          "orientation": "H",
+          "row": 4,
+          "col": 1
+        },
+        {
+          "id": "truck_5",
+          "type": "truck",
+          "orientation": "V",
+          "row": 3,
+          "col": 4
+        },
+        {
+          "id": "truck_6",
+          "type": "truck",
+          "orientation": "H",
+          "row": 3,
+          "col": 0
+        },
+        {
+          "id": "car_7",
+          "type": "car",
+          "orientation": "H",
+          "row": 0,
+          "col": 4
+        },
+        {
+          "id": "car_8",
+          "type": "car",
+          "orientation": "V",
+          "row": 4,
+          "col": 5
+        },
+        {
+          "id": "car_9",
+          "type": "car",
+          "orientation": "V",
+          "row": 1,
+          "col": 0
+        },
+        {
+          "id": "car_10",
+          "type": "car",
+          "orientation": "H",
+          "row": 5,
+          "col": 0
+        },
+        {
+          "id": "car_11",
+          "type": "car",
+          "orientation": "V",
+          "row": 0,
+          "col": 2
+        }
+      ]
+    },
+    {
+      "level_id": 16,
+      "difficulty": "hard",
+      "min_moves": 12,
+      "vehicles": [
+        {
+          "id": "red_car",
+          "type": "car",
+          "orientation": "H",
+          "row": 2,
+          "col": 0
+        },
+        {
+          "id": "truck_1",
+          "type": "truck",
+          "orientation": "V",
+          "row": 1,
+          "col": 3
+        },
+        {
+          "id": "truck_2",
+          "type": "truck",
+          "orientation": "V",
+          "row": 1,
+          "col": 2
+        },
+        {
+          "id": "car_3",
+          "type": "car",
+          "orientation": "H",
+          "row": 3,
+          "col": 4
+        },
+        {
+          "id": "car_4",
+          "type": "car",
+          "orientation": "V",
+          "row": 0,
+          "col": 0
+        },
+        {
+          "id": "car_5",
+          "type": "car",
+          "orientation": "H",
+          "row": 5,
+          "col": 3
+        },
+        {
+          "id": "car_6",
+          "type": "car",
+          "orientation": "V",
+          "row": 4,
+          "col": 0
+        },
+        {
+          "id": "car_7",
+          "type": "car",
+          "orientation": "H",
+          "row": 4,
+          "col": 3
+        },
+        {
+          "id": "truck_8",
+          "type": "truck",
+          "orientation": "H",
+          "row": 0,
+          "col": 1
+        },
+        {
+          "id": "car_9",
+          "type": "car",
+          "orientation": "V",
+          "row": 0,
+          "col": 4
+        },
+        {
+          "id": "car_10",
+          "type": "car",
+          "orientation": "V",
+          "row": 4,
+          "col": 5
+        }
+      ]
+    },
+    {
+      "level_id": 17,
+      "difficulty": "hard",
+      "min_moves": 12,
+      "vehicles": [
+        {
+          "id": "red_car",
+          "type": "car",
+          "orientation": "H",
+          "row": 2,
+          "col": 0
+        },
+        {
+          "id": "car_1",
+          "type": "car",
+          "orientation": "H",
+          "row": 4,
+          "col": 3
+        },
+        {
+          "id": "truck_2",
+          "type": "truck",
+          "orientation": "V",
+          "row": 2,
+          "col": 5
+        },
+        {
+          "id": "truck_3",
+          "type": "truck",
+          "orientation": "V",
+          "row": 1,
+          "col": 2
+        },
+        {
+          "id": "car_4",
+          "type": "car",
+          "orientation": "V",
+          "row": 4,
+          "col": 0
+        },
+        {
+          "id": "truck_5",
+          "type": "truck",
+          "orientation": "V",
+          "row": 1,
+          "col": 3
+        },
+        {
+          "id": "car_6",
+          "type": "car",
+          "orientation": "H",
+          "row": 5,
+          "col": 2
+        },
+        {
+          "id": "car_7",
+          "type": "car",
+          "orientation": "V",
+          "row": 0,
+          "col": 5
+        }
+      ]
+    },
+    {
+      "level_id": 18,
+      "difficulty": "hard",
+      "min_moves": 12,
+      "vehicles": [
+        {
+          "id": "red_car",
+          "type": "car",
+          "orientation": "H",
+          "row": 2,
+          "col": 1
+        },
+        {
+          "id": "truck_1",
+          "type": "truck",
+          "orientation": "V",
+          "row": 1,
+          "col": 5
+        },
+        {
+          "id": "car_2",
+          "type": "car",
+          "orientation": "V",
+          "row": 0,
+          "col": 3
+        },
+        {
+          "id": "car_3",
+          "type": "car",
+          "orientation": "H",
+          "row": 0,
+          "col": 1
+        },
+        {
+          "id": "car_4",
+          "type": "car",
+          "orientation": "H",
+          "row": 4,
+          "col": 3
+        },
+        {
+          "id": "truck_5",
+          "type": "truck",
+          "orientation": "V",
+          "row": 1,
+          "col": 4
+        },
+        {
+          "id": "car_6",
+          "type": "car",
+          "orientation": "V",
+          "row": 4,
+          "col": 2
+        },
+        {
+          "id": "truck_7",
+          "type": "truck",
+          "orientation": "H",
+          "row": 3,
+          "col": 0
+        },
+        {
+          "id": "car_8",
+          "type": "car",
+          "orientation": "V",
+          "row": 1,
+          "col": 0
+        }
+      ]
+    },
+    {
+      "level_id": 19,
+      "difficulty": "very_hard",
+      "min_moves": 12,
+      "vehicles": [
+        {
+          "id": "red_car",
+          "type": "car",
+          "orientation": "H",
+          "row": 2,
+          "col": 1
+        },
+        {
+          "id": "car_1",
+          "type": "car",
+          "orientation": "H",
+          "row": 3,
+          "col": 0
+        },
+        {
+          "id": "truck_2",
+          "type": "truck",
+          "orientation": "H",
+          "row": 3,
+          "col": 2
+        },
+        {
+          "id": "car_3",
+          "type": "car",
+          "orientation": "H",
+          "row": 1,
+          "col": 0
+        },
+        {
+          "id": "car_4",
+          "type": "car",
+          "orientation": "H",
+          "row": 0,
+          "col": 2
+        },
+        {
+          "id": "car_5",
+          "type": "car",
+          "orientation": "H",
+          "row": 4,
+          "col": 4
+        },
+        {
+          "id": "car_6",
+          "type": "car",
+          "orientation": "V",
+          "row": 4,
+          "col": 0
+        },
+        {
+          "id": "car_7",
+          "type": "car",
+          "orientation": "H",
+          "row": 5,
+          "col": 2
+        },
+        {
+          "id": "truck_8",
+          "type": "truck",
+          "orientation": "H",
+          "row": 4,
+          "col": 1
+        },
+        {
+          "id": "truck_9",
+          "type": "truck",
+          "orientation": "V",
+          "row": 1,
+          "col": 5
+        },
+        {
+          "id": "car_10",
+          "type": "car",
+          "orientation": "V",
+          "row": 1,
+          "col": 4
+        }
+      ]
+    },
+    {
+      "level_id": 20,
+      "difficulty": "very_hard",
+      "min_moves": 13,
+      "vehicles": [
+        {
+          "id": "red_car",
+          "type": "car",
+          "orientation": "H",
+          "row": 2,
+          "col": 1
+        },
+        {
+          "id": "truck_1",
+          "type": "truck",
+          "orientation": "V",
+          "row": 1,
+          "col": 4
+        },
+        {
+          "id": "car_2",
+          "type": "car",
+          "orientation": "V",
+          "row": 0,
+          "col": 0
+        },
+        {
+          "id": "car_3",
+          "type": "car",
+          "orientation": "V",
+          "row": 3,
+          "col": 0
+        },
+        {
+          "id": "car_4",
+          "type": "car",
+          "orientation": "V",
+          "row": 0,
+          "col": 3
+        },
+        {
+          "id": "car_5",
+          "type": "car",
+          "orientation": "H",
+          "row": 0,
+          "col": 1
+        },
+        {
+          "id": "car_6",
+          "type": "car",
+          "orientation": "V",
+          "row": 1,
+          "col": 5
+        },
+        {
+          "id": "car_7",
+          "type": "car",
+          "orientation": "H",
+          "row": 4,
+          "col": 4
+        },
+        {
+          "id": "car_8",
+          "type": "car",
+          "orientation": "H",
+          "row": 3,
+          "col": 2
+        },
+        {
+          "id": "car_9",
+          "type": "car",
+          "orientation": "V",
+          "row": 4,
+          "col": 2
+        },
+        {
+          "id": "truck_10",
+          "type": "truck",
+          "orientation": "V",
+          "row": 3,
+          "col": 1
+        }
+      ]
+    },
+    {
+      "level_id": 21,
+      "difficulty": "very_hard",
+      "min_moves": 14,
+      "vehicles": [
+        {
+          "id": "red_car",
+          "type": "car",
+          "orientation": "H",
+          "row": 2,
+          "col": 0
+        },
+        {
+          "id": "car_1",
+          "type": "car",
+          "orientation": "V",
+          "row": 1,
+          "col": 5
+        },
+        {
+          "id": "car_2",
+          "type": "car",
+          "orientation": "H",
+          "row": 0,
+          "col": 4
+        },
+        {
+          "id": "truck_3",
+          "type": "truck",
+          "orientation": "V",
+          "row": 1,
+          "col": 4
+        },
+        {
+          "id": "car_4",
+          "type": "car",
+          "orientation": "H",
+          "row": 5,
+          "col": 3
+        },
+        {
+          "id": "truck_5",
+          "type": "truck",
+          "orientation": "V",
+          "row": 3,
+          "col": 0
+        },
+        {
+          "id": "car_6",
+          "type": "car",
+          "orientation": "V",
+          "row": 4,
+          "col": 1
+        },
+        {
+          "id": "car_7",
+          "type": "car",
+          "orientation": "H",
+          "row": 3,
+          "col": 2
+        },
+        {
+          "id": "car_8",
+          "type": "car",
+          "orientation": "V",
+          "row": 4,
+          "col": 2
+        },
+        {
+          "id": "car_9",
+          "type": "car",
+          "orientation": "H",
+          "row": 1,
+          "col": 0
+        },
+        {
+          "id": "car_10",
+          "type": "car",
+          "orientation": "V",
+          "row": 1,
+          "col": 2
+        }
+      ]
+    },
+    {
+      "level_id": 22,
+      "difficulty": "very_hard",
+      "min_moves": 14,
+      "vehicles": [
+        {
+          "id": "red_car",
+          "type": "car",
+          "orientation": "H",
+          "row": 2,
+          "col": 0
+        },
+        {
+          "id": "car_1",
+          "type": "car",
+          "orientation": "V",
+          "row": 1,
+          "col": 5
+        },
+        {
+          "id": "car_2",
+          "type": "car",
+          "orientation": "H",
+          "row": 5,
+          "col": 1
+        },
+        {
+          "id": "car_3",
+          "type": "car",
+          "orientation": "V",
+          "row": 0,
+          "col": 3
+        },
+        {
+          "id": "car_4",
+          "type": "car",
+          "orientation": "V",
+          "row": 4,
+          "col": 0
+        },
+        {
+          "id": "car_5",
+          "type": "car",
+          "orientation": "V",
+          "row": 2,
+          "col": 4
+        },
+        {
+          "id": "car_6",
+          "type": "car",
+          "orientation": "V",
+          "row": 4,
+          "col": 5
+        },
+        {
+          "id": "car_7",
+          "type": "car",
+          "orientation": "V",
+          "row": 3,
+          "col": 3
+        },
+        {
+          "id": "car_8",
+          "type": "car",
+          "orientation": "H",
+          "row": 4,
+          "col": 1
+        },
+        {
+          "id": "truck_9",
+          "type": "truck",
+          "orientation": "V",
+          "row": 1,
+          "col": 2
+        }
+      ]
+    },
+    {
+      "level_id": 23,
+      "difficulty": "very_hard",
+      "min_moves": 15,
+      "vehicles": [
+        {
+          "id": "red_car",
+          "type": "car",
+          "orientation": "H",
+          "row": 2,
+          "col": 1
+        },
+        {
+          "id": "car_1",
+          "type": "car",
+          "orientation": "V",
+          "row": 2,
+          "col": 4
+        },
+        {
+          "id": "truck_2",
+          "type": "truck",
+          "orientation": "H",
+          "row": 4,
+          "col": 3
+        },
+        {
+          "id": "truck_3",
+          "type": "truck",
+          "orientation": "V",
+          "row": 1,
+          "col": 3
+        },
+        {
+          "id": "car_4",
+          "type": "car",
+          "orientation": "V",
+          "row": 1,
+          "col": 0
+        },
+        {
+          "id": "car_5",
+          "type": "car",
+          "orientation": "H",
+          "row": 3,
+          "col": 0
+        },
+        {
+          "id": "car_6",
+          "type": "car",
+          "orientation": "V",
+          "row": 0,
+          "col": 4
+        },
+        {
+          "id": "car_7",
+          "type": "car",
+          "orientation": "H",
+          "row": 0,
+          "col": 2
+        },
+        {
+          "id": "truck_8",
+          "type": "truck",
+          "orientation": "H",
+          "row": 5,
+          "col": 3
+        },
+        {
+          "id": "car_9",
+          "type": "car",
+          "orientation": "V",
+          "row": 3,
+          "col": 2
+        }
+      ]
+    },
+    {
+      "level_id": 24,
+      "difficulty": "very_hard",
+      "min_moves": 15,
+      "vehicles": [
+        {
+          "id": "red_car",
+          "type": "car",
+          "orientation": "H",
+          "row": 2,
+          "col": 0
+        },
+        {
+          "id": "car_1",
+          "type": "car",
+          "orientation": "V",
+          "row": 2,
+          "col": 2
+        },
+        {
+          "id": "car_2",
+          "type": "car",
+          "orientation": "V",
+          "row": 4,
+          "col": 1
+        },
+        {
+          "id": "car_3",
+          "type": "car",
+          "orientation": "V",
+          "row": 0,
+          "col": 4
+        },
+        {
+          "id": "car_4",
+          "type": "car",
+          "orientation": "V",
+          "row": 2,
+          "col": 4
+        },
+        {
+          "id": "car_5",
+          "type": "car",
+          "orientation": "H",
+          "row": 4,
+          "col": 2
+        },
+        {
+          "id": "truck_6",
+          "type": "truck",
+          "orientation": "V",
+          "row": 1,
+          "col": 5
+        },
+        {
+          "id": "car_7",
+          "type": "car",
+          "orientation": "H",
+          "row": 5,
+          "col": 2
+        },
+        {
+          "id": "truck_8",
+          "type": "truck",
+          "orientation": "H",
+          "row": 0,
+          "col": 0
+        }
+      ]
+    },
+    {
+      "level_id": 25,
+      "difficulty": "very_hard",
+      "min_moves": 16,
+      "vehicles": [
+        {
+          "id": "red_car",
+          "type": "car",
+          "orientation": "H",
+          "row": 2,
+          "col": 0
+        },
+        {
+          "id": "car_1",
+          "type": "car",
+          "orientation": "V",
+          "row": 2,
+          "col": 2
+        },
+        {
+          "id": "car_2",
+          "type": "car",
+          "orientation": "V",
+          "row": 1,
+          "col": 5
+        },
+        {
+          "id": "car_3",
+          "type": "car",
+          "orientation": "V",
+          "row": 0,
+          "col": 3
+        },
+        {
+          "id": "truck_4",
+          "type": "truck",
+          "orientation": "H",
+          "row": 4,
+          "col": 0
+        },
+        {
+          "id": "car_5",
+          "type": "car",
+          "orientation": "H",
+          "row": 1,
+          "col": 1
+        },
+        {
+          "id": "car_6",
+          "type": "car",
+          "orientation": "V",
+          "row": 3,
+          "col": 3
+        },
+        {
+          "id": "car_7",
+          "type": "car",
+          "orientation": "V",
+          "row": 0,
+          "col": 4
+        },
+        {
+          "id": "car_8",
+          "type": "car",
+          "orientation": "V",
+          "row": 4,
+          "col": 5
+        },
+        {
+          "id": "car_9",
+          "type": "car",
+          "orientation": "V",
+          "row": 0,
+          "col": 0
+        }
+      ]
+    },
+    {
+      "level_id": 26,
+      "difficulty": "expert",
+      "min_moves": 20,
+      "vehicles": [
+        {
+          "id": "red_car",
+          "type": "car",
+          "orientation": "H",
+          "row": 2,
+          "col": 0
+        },
+        {
+          "id": "car_1",
+          "type": "car",
+          "orientation": "V",
+          "row": 2,
+          "col": 2
+        },
+        {
+          "id": "car_2",
+          "type": "car",
+          "orientation": "V",
+          "row": 0,
+          "col": 3
+        },
+        {
+          "id": "car_3",
+          "type": "car",
+          "orientation": "H",
+          "row": 3,
+          "col": 3
+        },
+        {
+          "id": "car_4",
+          "type": "car",
+          "orientation": "H",
+          "row": 5,
+          "col": 2
+        },
+        {
+          "id": "truck_5",
+          "type": "truck",
+          "orientation": "V",
+          "row": 3,
+          "col": 0
+        },
+        {
+          "id": "truck_6",
+          "type": "truck",
+          "orientation": "H",
+          "row": 0,
+          "col": 0
+        },
+        {
+          "id": "truck_7",
+          "type": "truck",
+          "orientation": "V",
+          "row": 0,
+          "col": 5
+        },
+        {
+          "id": "truck_8",
+          "type": "truck",
+          "orientation": "V",
+          "row": 0,
+          "col": 4
+        },
+        {
+          "id": "car_9",
+          "type": "car",
+          "orientation": "H",
+          "row": 4,
+          "col": 3
+        },
+        {
+          "id": "car_10",
+          "type": "car",
+          "orientation": "V",
+          "row": 3,
+          "col": 1
+        }
+      ]
+    },
+    {
+      "level_id": 27,
+      "difficulty": "expert",
+      "min_moves": 20,
+      "vehicles": [
+        {
+          "id": "red_car",
+          "type": "car",
+          "orientation": "H",
+          "row": 2,
+          "col": 1
+        },
+        {
+          "id": "car_1",
+          "type": "car",
+          "orientation": "V",
+          "row": 1,
+          "col": 5
+        },
+        {
+          "id": "car_2",
+          "type": "car",
+          "orientation": "H",
+          "row": 4,
+          "col": 4
+        },
+        {
+          "id": "car_3",
+          "type": "car",
+          "orientation": "H",
+          "row": 5,
+          "col": 0
+        },
+        {
+          "id": "car_4",
+          "type": "car",
+          "orientation": "V",
+          "row": 3,
+          "col": 2
+        },
+        {
+          "id": "truck_5",
+          "type": "truck",
+          "orientation": "V",
+          "row": 1,
+          "col": 4
+        },
+        {
+          "id": "car_6",
+          "type": "car",
+          "orientation": "H",
+          "row": 1,
+          "col": 2
+        },
+        {
+          "id": "truck_7",
+          "type": "truck",
+          "orientation": "H",
+          "row": 0,
+          "col": 1
+        },
+        {
+          "id": "truck_8",
+          "type": "truck",
+          "orientation": "V",
+          "row": 2,
+          "col": 0
+        },
+        {
+          "id": "car_9",
+          "type": "car",
+          "orientation": "H",
+          "row": 5,
+          "col": 3
+        },
+        {
+          "id": "car_10",
+          "type": "car",
+          "orientation": "V",
+          "row": 3,
+          "col": 1
+        },
+        {
+          "id": "car_11",
+          "type": "car",
+          "orientation": "V",
+          "row": 3,
+          "col": 3
+        }
+      ]
+    },
+    {
+      "level_id": 28,
+      "difficulty": "expert",
+      "min_moves": 21,
+      "vehicles": [
+        {
+          "id": "red_car",
+          "type": "car",
+          "orientation": "H",
+          "row": 2,
+          "col": 1
+        },
+        {
+          "id": "car_1",
+          "type": "car",
+          "orientation": "V",
+          "row": 2,
+          "col": 3
+        },
+        {
+          "id": "truck_2",
+          "type": "truck",
+          "orientation": "H",
+          "row": 5,
+          "col": 2
+        },
+        {
+          "id": "car_3",
+          "type": "car",
+          "orientation": "H",
+          "row": 4,
+          "col": 3
+        },
+        {
+          "id": "car_4",
+          "type": "car",
+          "orientation": "V",
+          "row": 4,
+          "col": 0
+        },
+        {
+          "id": "truck_5",
+          "type": "truck",
+          "orientation": "V",
+          "row": 3,
+          "col": 5
+        },
+        {
+          "id": "truck_6",
+          "type": "truck",
+          "orientation": "H",
+          "row": 0,
+          "col": 0
+        },
+        {
+          "id": "car_7",
+          "type": "car",
+          "orientation": "V",
+          "row": 0,
+          "col": 3
+        },
+        {
+          "id": "car_8",
+          "type": "car",
+          "orientation": "V",
+          "row": 0,
+          "col": 4
+        },
+        {
+          "id": "car_9",
+          "type": "car",
+          "orientation": "V",
+          "row": 3,
+          "col": 2
+        },
+        {
+          "id": "car_10",
+          "type": "car",
+          "orientation": "H",
+          "row": 1,
+          "col": 1
+        }
+      ]
+    },
+    {
+      "level_id": 29,
+      "difficulty": "expert",
+      "min_moves": 21,
+      "vehicles": [
+        {
+          "id": "red_car",
+          "type": "car",
+          "orientation": "H",
+          "row": 2,
+          "col": 0
+        },
+        {
+          "id": "truck_1",
+          "type": "truck",
+          "orientation": "V",
+          "row": 0,
+          "col": 2
+        },
+        {
+          "id": "car_2",
+          "type": "car",
+          "orientation": "V",
+          "row": 4,
+          "col": 1
+        },
+        {
+          "id": "car_3",
+          "type": "car",
+          "orientation": "V",
+          "row": 4,
+          "col": 5
+        },
+        {
+          "id": "car_4",
+          "type": "car",
+          "orientation": "H",
+          "row": 4,
+          "col": 2
+        },
+        {
+          "id": "car_5",
+          "type": "car",
+          "orientation": "V",
+          "row": 1,
+          "col": 4
+        },
+        {
+          "id": "car_6",
+          "type": "car",
+          "orientation": "H",
+          "row": 0,
+          "col": 3
+        },
+        {
+          "id": "car_7",
+          "type": "car",
+          "orientation": "V",
+          "row": 3,
+          "col": 0
+        },
+        {
+          "id": "car_8",
+          "type": "car",
+          "orientation": "V",
+          "row": 4,
+          "col": 4
+        },
+        {
+          "id": "car_9",
+          "type": "car",
+          "orientation": "V",
+          "row": 1,
+          "col": 3
+        },
+        {
+          "id": "car_10",
+          "type": "car",
+          "orientation": "H",
+          "row": 5,
+          "col": 2
+        },
+        {
+          "id": "car_11",
+          "type": "car",
+          "orientation": "V",
+          "row": 0,
+          "col": 5
+        }
+      ]
+    },
+    {
+      "level_id": 30,
+      "difficulty": "expert",
+      "min_moves": 25,
+      "vehicles": [
+        {
+          "id": "red_car",
+          "type": "car",
+          "orientation": "H",
+          "row": 2,
+          "col": 0
+        },
+        {
+          "id": "truck_1",
+          "type": "truck",
+          "orientation": "V",
+          "row": 1,
+          "col": 4
+        },
+        {
+          "id": "car_2",
+          "type": "car",
+          "orientation": "V",
+          "row": 1,
+          "col": 5
+        },
+        {
+          "id": "car_3",
+          "type": "car",
+          "orientation": "V",
+          "row": 3,
+          "col": 1
+        },
+        {
+          "id": "car_4",
+          "type": "car",
+          "orientation": "H",
+          "row": 4,
+          "col": 2
+        },
+        {
+          "id": "car_5",
+          "type": "car",
+          "orientation": "V",
+          "row": 3,
+          "col": 5
+        },
+        {
+          "id": "truck_6",
+          "type": "truck",
+          "orientation": "H",
+          "row": 0,
+          "col": 1
+        },
+        {
+          "id": "car_7",
+          "type": "car",
+          "orientation": "V",
+          "row": 1,
+          "col": 2
+        },
+        {
+          "id": "car_8",
+          "type": "car",
+          "orientation": "H",
+          "row": 1,
+          "col": 0
+        },
+        {
+          "id": "truck_9",
+          "type": "truck",
+          "orientation": "V",
+          "row": 3,
+          "col": 0
+        },
+        {
+          "id": "car_10",
+          "type": "car",
+          "orientation": "V",
+          "row": 2,
+          "col": 3
+        }
+      ]
+    }
+  ]
+}

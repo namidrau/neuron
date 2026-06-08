@@ -1,0 +1,100 @@
+Alles klar, hier ist die Notion-optimierte Version. Die abgesetzten Formeln sind in `$$...$$` verpackt, die Inline-Formeln in `$...$`. Das kannst du so direkt in Notion kopieren und er rendert dir die Mathe-Blöcke sauber weg.
+
+### Aufgabe 1 (Fragen zur Vorlesung)
+
+**Multiple-Choice-Frage:** Welche Komplexität hat die Funktion $f(n) = 4n^2 + 2n + 8$?
+
+* Antwort A: $\mathcal{O}(n)$
+* Antwort B: $\mathcal{O}(n^2)$
+* Antwort C: $\Omega(n^3)$
+
+Korrekte Antwort: B.
+Begründung: $n^2$ ist der Term mit dem höchsten Grad und bestimmt das asymptotische Wachstum. A und C sind falsch.
+
+**Verständnisfrage:** Warum divergiert die harmonische Reihe $\sum \frac{1}{n}$, obwohl die Folge der Summanden $\frac{1}{n}$ eine Nullfolge ist?
+Erklärungsansatz / Hänger: Ein notwendiges Kriterium für die Konvergenz einer Reihe ist, dass die Folge der Glieder eine Nullfolge ist. Das ist hier der Fall. Wir verstehen aber nicht ganz, warum das nicht ausreicht und ab welchem Punkt die Summe trotzdem über jede beliebige Schranke hinauswächst.
+
+---$
+$
+### Aufgabe 2 (Asymptotik)$
+$
+**a) Beweis für $f(n) \in \mathcal{O}(h(n)^6)$**$
+$
+Aus den Voraussetzungen folgt:$
+Es gibt $C_1 > 0$ und $n_1 > 0$, sodass $f(n) \leq C_1 \cdot g(n)^3$ für alle $n \geq n_1$.$
+Es gibt $C_2 > 0$ und $n_2 > 0$, sodass $g(n) \leq C_2 \cdot h(n)^2$ für alle $n \geq n_2$.$
+$
+Für alle $n \geq \max(n_1, n_2)$ setzen wir die zweite Ungleichung in die erste ein:$
+$
+$
+$$f(n) \leq C_1 \cdot (C_2 \cdot h(n)^2)^3$$$
+$
+$$f(n) \leq C_1 \cdot C_2^3 \cdot h(n)^6$$$
+$
+Wählen wir $C := C_1 \cdot C_2^3$ als neue Konstante (mit $C > 0$), so gilt $f(n) \leq C \cdot h(n)^6$. Damit ist $f(n) \in \mathcal{O}(h(n)^6)$ gezeigt.$
+$
+**b) Beweis für $f(n) \in \Omega(h(n)^3)$**$
+$
+Da $f(n) \in \Theta(g(n))$, gilt insbesondere auch $f(n) \in \Omega(g(n))$. Es gibt also $C_1 > 0$ und $n_1 > 0$, sodass $f(n) \geq C_1 \cdot g(n)$ für alle $n \geq n_1$.$
+Aus der zweiten Voraussetzung folgt: Es gibt $C_2 > 0$ und $n_2 > 0$, sodass $g(n) \geq C_2 \cdot h(n)^3$ für alle $n \geq n_2$.$
+$
+Für alle $n \geq \max(n_1, n_2)$ gilt durch Einsetzen:$
+$
+$
+$$f(n) \geq C_1 \cdot (C_2 \cdot h(n)^3) = (C_1 \cdot C_2) \cdot h(n)^3$$$
+$
+Mit der Konstante $C := C_1 \cdot C_2 > 0$ folgt direkt $f(n) \in \Omega(h(n)^3)$.$
+$
+---$
+$
+### Aufgabe 3 (Folgen)$
+$
+**a) $a_{n+1} = \sqrt{3+a_n}$ mit $a_1 = \sqrt{3}$**$
+$
+* **Beschränktheit:** Wir zeigen per Induktion, dass $a_n < 3$.$
+$n=1$: $a_1 = \sqrt{3} < 3$ (passt).$
+$n \to n+1$: Wenn $a_n < 3$, dann ist $a_{n+1} = \sqrt{3+a_n} < \sqrt{3+3} < 3$. Die Folge ist nach oben durch 3 beschränkt.$
+* **Monotonie:** $a_2 = \sqrt{3+\sqrt{3}} > \sqrt{3} = a_1$.$
+Gilt $a_{k+1} \geq a_k$, dann folgt $a_{k+2} = \sqrt{3+a_{k+1}} \geq \sqrt{3+a_k} = a_{k+1}$. Die Folge ist streng monoton steigend.$
+* **Grenzwert:** Nach dem Monotoniekriterium konvergiert die Folge gegen einen Grenzwert $a$.$
+Wir setzen $a$ in die Rekursion ein:$
+$
+$$a = \sqrt{3+a} \implies a^2 - a - 3 = 0$$$
+$
+$
+$
+Die pq-Formel liefert $a = \frac{1 \pm \sqrt{13}}{2}$. Da alle Folgenglieder positiv sind, ist der Grenzwert $a = \frac{1 + \sqrt{13}}{2}$.$
+$
+**b) Nullfolge, aber divergente Summe**$
+$
+Wir wählen die Folge $b_n = \frac{1}{n}$.$
+Der Grenzwert ist offensichtlich 0, es ist also eine Nullfolge.$
+Die zugehörige Reihe $\sum_{n=1}^{\infty} \frac{1}{n}$ ist die harmonische Reihe, die bekanntermaßen nicht konvergiert, sondern gegen Unendlich divergiert (Nachweis z.B. über das Minorantenkriterium).$
+$
+---$
+$
+### Aufgabe 4 (Folgen)$
+$
+**a) Grenzwerte für $n \to \infty$**$
+$
+* **$a_n = \frac{\cos n}{n^4}$:** Der Zähler ist durch $[-1, 1]$ beschränkt, während der Nenner unendlich groß wird. Nach dem Einschnürungssatz ist der Grenzwert **0**.$
+* **$b_n = \frac{2n^2 + 3n^3}{2n^3 + 3n^2}$:** Wir klammern im Zähler und Nenner $n^3$ aus und kürzen. Übrig bleibt $\frac{3 + 2/n}{2 + 3/n}$. Für $n \to \infty$ gehen die Brüche mit $n$ im Nenner gegen 0, der Grenzwert ist **$\frac{3}{2}$**.$
+* **$c_n = \frac{5n^2 + 4^n}{2^n(\sqrt{n} + 2^n)(3+1/n)}$:** Multipliziert man den Nenner aus, erhält man $2^n\sqrt{n} + 4^n$. Wir kürzen den gesamten Bruch mit dem dominanten Term $4^n$. Alle restlichen Terme (wie $\frac{5n^2}{4^n}$ oder $\frac{1}{n}$) streben gegen 0. Der Grenzwert ergibt sich zu $\frac{0+1}{(0+1)(3+0)} =$ **$\frac{1}{3}$**.$
+$
+**b) Monotonie**$
+$
+* **$a_n = \frac{\cos n}{n^4}$:** **Nicht monoton**, da die Cosinus-Funktion das Vorzeichen wechselt und die Werte somit abwechselnd steigen und fallen.$
+* **$d_n = \sum_{k=0}^{n} \left(\frac{1}{2}\right)^k$:** **Streng monoton steigend**, weil mit jedem Laufindex $k$ ein echt positiver Summand dazuaddiert wird.$
+* **$e_n = (-1)^{3n}\frac{\sqrt{3^n}}{(-2)^n}$:** Wir fassen die Vorzeichen zusammen:$
+$
+$$(-1)^{3n} = (-1)^n \quad \text{und} \quad (-2)^n = (-1)^n \cdot 2^n$$$
+$
+$
+$
+Die $(-1)^n$ kürzen sich komplett weg. Übrig bleibt:$
+$
+$$e_n = \frac{(\sqrt{3})^n}{2^n} = \left(\frac{\sqrt{3}}{2}\right)^n$$$
+$
+$
+$
+Da die Basis $\frac{\sqrt{3}}{2} < 1$ ist, ist die Folge **streng monoton fallend**.

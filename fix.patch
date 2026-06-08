@@ -1,0 +1,17 @@
+--- app/target-digits/[level]/page.tsx
++++ app/target-digits/[level]/page.tsx
+@@ -219,4 +219,10 @@
+                   </Link>
+                   <Link href="/target-digits">
+-                     <button className="w-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 py-4 rounded-2xl font-bold hover:bg-slate-200 dark:hover:bg-slate-
++                     <button className="w-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 py-4 rounded-2xl font-bold hover:bg-slate-200 dark:hover:bg-slate-700 transition-colors">
++                        {GERMAN_TEXTS.targetDigits.game.backToMenu}
++                     </button>
++                  </Link>
++               </div>
++            </div>
++         </div>
++      )}
++    </div>
++  );
++}
