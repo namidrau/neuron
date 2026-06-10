@@ -30,39 +30,43 @@ import { NavItem } from '../components/NavItem';
 import { BentoCard } from '../components/BentoCard';
 import { GameCard } from '../components/GameCard';
 import { ProgressChart } from '../components/ProgressChart';
+import TuringsGridTutorialStatic from '../components/TuringsGridTutorialStatic';
 
 const App = () => {
   const [activeTab, setActiveTab] = useState('dashboard');
   const [isDarkMode, setIsDarkMode] = useState(false);
   const [sidebarOpen, setSidebarOpen] = useState(true);
 
-  const [activeTutorial, setActiveTutorial] = useState<'targetDigits' | 'rushHour' | 'planarity' | null>(null);
+  const [activeTutorial, setActiveTutorial] = useState<'targetDigits' | 'approximation' | 'rushHour' | 'planarity' | 'turingsGrid' | null>(null);
   const [tutorialStep, setTutorialStep] = useState(0);
-  const [hideTargetDigitsTutorial, setHideTargetDigitsTutorial] = useState(false);
-  const [hideRushHourTutorial, setHideRushHourTutorial] = useState(false);
-  const [hidePlanarityTutorial, setHidePlanarityTutorial] = useState(false);
-
-  useEffect(() => {
-    if (typeof window !== 'undefined') {
-      const storedTarget = localStorage.getItem('hideTargetDigitsTutorial');
-      if (storedTarget === 'true') {
-        setHideTargetDigitsTutorial(true);
-      }
-      const storedRushHour = localStorage.getItem('hideRushHourTutorial');
-      if (storedRushHour === 'true') {
-        setHideRushHourTutorial(true);
-      }
-      const storedPlanarity = localStorage.getItem('hidePlanarityTutorial');
-      if (storedPlanarity === 'true') {
-        setHidePlanarityTutorial(true);
-      }
-    }
-  }, []);
+  const [hideTargetDigitsTutorial, setHideTargetDigitsTutorial] = useState(() => (
+    typeof window !== 'undefined' && localStorage.getItem('hideTargetDigitsTutorial') === 'true'
+  ));
+  const [hideApproximationTutorial, setHideApproximationTutorial] = useState(() => (
+    typeof window !== 'undefined' && localStorage.getItem('hideApproximationTutorial') === 'true'
+  ));
+  const [hideRushHourTutorial, setHideRushHourTutorial] = useState(() => (
+    typeof window !== 'undefined' && localStorage.getItem('hideRushHourTutorial') === 'true'
+  ));
+  const [hidePlanarityTutorial, setHidePlanarityTutorial] = useState(() => (
+    typeof window !== 'undefined' && localStorage.getItem('hidePlanarityTutorial') === 'true'
+  ));
+  const [hideTuringsGridTutorial, setHideTuringsGridTutorial] = useState(() => (
+    typeof window !== 'undefined' && localStorage.getItem('hideTuringsGridTutorial') === 'true'
+  ));
 
   const handleTargetDigitsClick = (e: React.MouseEvent) => {
     if (!hideTargetDigitsTutorial) {
       e.preventDefault();
       setActiveTutorial('targetDigits');
+      setTutorialStep(0);
+    }
+  };
+
+  const handleApproximationClick = (e: React.MouseEvent) => {
+    if (!hideApproximationTutorial) {
+      e.preventDefault();
+      setActiveTutorial('approximation');
       setTutorialStep(0);
     }
   };
@@ -83,6 +87,14 @@ const App = () => {
     }
   };
 
+  const handleTuringsGridClick = (e: React.MouseEvent) => {
+    if (!hideTuringsGridTutorial) {
+      e.preventDefault();
+      setActiveTutorial('turingsGrid');
+      setTutorialStep(0);
+    }
+  };
+
   const handleTutorialClose = () => {
     setActiveTutorial(null);
   };
@@ -94,6 +106,11 @@ const App = () => {
       if (typeof window !== 'undefined') {
         localStorage.setItem('hideTargetDigitsTutorial', checked ? 'true' : 'false');
       }
+    } else if (activeTutorial === 'approximation') {
+      setHideApproximationTutorial(checked);
+      if (typeof window !== 'undefined') {
+        localStorage.setItem('hideApproximationTutorial', checked ? 'true' : 'false');
+      }
     } else if (activeTutorial === 'rushHour') {
       setHideRushHourTutorial(checked);
       if (typeof window !== 'undefined') {
@@ -103,6 +120,11 @@ const App = () => {
       setHidePlanarityTutorial(checked);
       if (typeof window !== 'undefined') {
         localStorage.setItem('hidePlanarityTutorial', checked ? 'true' : 'false');
+      }
+    } else if (activeTutorial === 'turingsGrid') {
+      setHideTuringsGridTutorial(checked);
+      if (typeof window !== 'undefined') {
+        localStorage.setItem('hideTuringsGridTutorial', checked ? 'true' : 'false');
       }
     }
   };
@@ -258,7 +280,7 @@ const App = () => {
                 <div className="flex justify-between items-center px-4">
                    <h3 className="text-2xl font-black">{GERMAN_TEXTS.mathTab.title}</h3>
                 </div>
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6">
                   <Link href="/target-digits" className="block group focus:outline-none" onClick={handleTargetDigitsClick}>
                     <div className="bg-gradient-to-br from-orange-400 to-rose-500 rounded-[3rem] p-10 text-white shadow-xl shadow-orange-300/40 dark:shadow-none flex flex-col items-center justify-between transition-transform duration-500 hover:scale-[1.02] hover:-translate-y-2 h-full relative overflow-hidden">
                       <div className="text-center z-10 w-full mb-8">
@@ -274,6 +296,26 @@ const App = () => {
                         🎯
                       </div>
                       <button className="w-full bg-white text-orange-500 px-6 py-4 rounded-2xl font-bold shadow-lg flex items-center justify-center hover:scale-105 active:scale-95 transition-all z-10">
+                        {GERMAN_TEXTS.mathTab.selectLevelBtn}
+                        <ChevronRight className="w-5 h-5 ml-2" />
+                      </button>
+                    </div>
+                  </Link>
+                  <Link href="/approximation" className="block group focus:outline-none" onClick={handleApproximationClick}>
+                    <div className="bg-gradient-to-br from-sky-400 to-indigo-500 rounded-[3rem] p-10 text-white shadow-xl shadow-sky-300/40 dark:shadow-none flex flex-col items-center justify-between transition-transform duration-500 hover:scale-[1.02] hover:-translate-y-2 h-full relative overflow-hidden">
+                      <div className="text-center z-10 w-full mb-8">
+                        <span className="bg-white/20 px-4 py-1.5 rounded-full text-[10px] font-black uppercase tracking-widest mb-4 inline-block">
+                          {GERMAN_TEXTS.mathTab.approximationLevelCount}
+                        </span>
+                        <h2 className="text-4xl font-black mb-2">{GERMAN_TEXTS.mathTab.approximationTitle}</h2>
+                        <p className="text-white/90 font-medium">
+                          {GERMAN_TEXTS.mathTab.approximationDesc}
+                        </p>
+                      </div>
+                      <div className="text-7xl group-hover:scale-110 group-hover:rotate-6 transition-transform duration-500 origin-center filter drop-shadow-2xl z-10 mb-8">
+                        🔵
+                      </div>
+                      <button className="w-full bg-white text-sky-600 px-6 py-4 rounded-2xl font-bold shadow-lg flex items-center justify-center hover:scale-105 active:scale-95 transition-all z-10">
                         {GERMAN_TEXTS.mathTab.selectLevelBtn}
                         <ChevronRight className="w-5 h-5 ml-2" />
                       </button>
@@ -329,6 +371,27 @@ const App = () => {
                       </button>
                     </div>
                   </Link>
+
+                  <Link href="/turings-grid" className="block group focus:outline-none" onClick={handleTuringsGridClick}>
+                    <div className="bg-gradient-to-br from-teal-400 to-emerald-500 rounded-[3rem] p-10 text-white shadow-xl shadow-teal-300/40 dark:shadow-none flex flex-col items-center justify-between transition-transform duration-500 hover:scale-[1.02] hover:-translate-y-2 h-full relative overflow-hidden">
+                      <div className="text-center z-10 w-full mb-8">
+                        <span className="bg-white/20 px-4 py-1.5 rounded-full text-[10px] font-black uppercase tracking-widest mb-4 inline-block">
+                          30 Level
+                        </span>
+                        <h2 className="text-4xl font-black mb-2">{GERMAN_TEXTS.turingsGrid.turingsGridTag}</h2>
+                        <p className="text-white/90 font-medium">
+                          {GERMAN_TEXTS.turingsGrid.selectLevelDesc}
+                        </p>
+                      </div>
+                      <div className="text-7xl group-hover:scale-110 group-hover:rotate-6 transition-transform duration-500 origin-center filter drop-shadow-2xl z-10 mb-8">
+                        🟩
+                      </div>
+                      <button className="w-full bg-white text-slate-800 px-6 py-4 rounded-2xl font-bold shadow-lg flex items-center justify-center hover:scale-105 active:scale-95 transition-all z-10">
+                        {GERMAN_TEXTS.mathTab.selectLevelBtn}
+                        <ChevronRight className="w-5 h-5 ml-2" />
+                      </button>
+                    </div>
+                  </Link>
                 </div>
              </div>
           )}
@@ -357,7 +420,11 @@ const App = () => {
             <h2 className="text-2xl font-black mb-6">{GERMAN_TEXTS[activeTutorial].tutorial.title}</h2>
             
             <div className="bg-slate-50 dark:bg-slate-800/50 rounded-3xl p-6 min-h-[220px] flex flex-col justify-center items-center w-full mb-6 relative">
-              <div className="text-5xl mb-4">{GERMAN_TEXTS[activeTutorial].tutorial.tabs[tutorialStep].icon}</div>
+              {activeTutorial === 'turingsGrid' ? (
+                <TuringsGridTutorialStatic step={tutorialStep} />
+              ) : (
+                <div className="text-5xl mb-4">{GERMAN_TEXTS[activeTutorial].tutorial.tabs[tutorialStep].icon}</div>
+              )}
               <h3 className="font-bold text-lg mb-2">{GERMAN_TEXTS[activeTutorial].tutorial.tabs[tutorialStep].title}</h3>
               <p className="text-slate-500 font-medium text-sm leading-relaxed">
                  {GERMAN_TEXTS[activeTutorial].tutorial.tabs[tutorialStep].desc}
@@ -376,7 +443,7 @@ const App = () => {
             </div>
             
             <div className="flex items-center gap-2 mb-6 text-sm text-slate-500">
-              <input type="checkbox" id="hideTutorial" checked={activeTutorial === 'targetDigits' ? hideTargetDigitsTutorial : activeTutorial === 'rushHour' ? hideRushHourTutorial : hidePlanarityTutorial} onChange={handleTutorialToggle} className="w-4 h-4 rounded border-slate-300 text-indigo-600 focus:ring-indigo-600" />
+              <input type="checkbox" id="hideTutorial" checked={activeTutorial === 'targetDigits' ? hideTargetDigitsTutorial : activeTutorial === 'approximation' ? hideApproximationTutorial : activeTutorial === 'rushHour' ? hideRushHourTutorial : activeTutorial === 'planarity' ? hidePlanarityTutorial : hideTuringsGridTutorial} onChange={handleTutorialToggle} className="w-4 h-4 rounded border-slate-300 text-indigo-600 focus:ring-indigo-600" />
               <label htmlFor="hideTutorial" className="cursor-pointer font-medium">Nicht mehr anzeigen</label>
             </div>
 
@@ -390,7 +457,7 @@ const App = () => {
                 <ChevronRight className="w-5 h-5" />
               </button>
             ) : (
-              <Link href={activeTutorial === 'targetDigits' ? "/target-digits" : activeTutorial === 'rushHour' ? "/rush-hour" : "/planarity"} className="w-full" onClick={() => setActiveTutorial(null)}>
+              <Link href={activeTutorial === 'targetDigits' ? "/target-digits" : activeTutorial === 'approximation' ? "/approximation" : activeTutorial === 'rushHour' ? "/rush-hour" : activeTutorial === 'planarity' ? "/planarity" : "/turings-grid"} className="w-full" onClick={() => setActiveTutorial(null)}>
                 <button className="w-full bg-indigo-600 text-white py-3.5 rounded-2xl font-bold flex items-center justify-center gap-2 hover:scale-105 active:scale-95 transition-transform shadow-lg shadow-indigo-600/30">
                   {GERMAN_TEXTS[activeTutorial].tutorial.startBtn}
                   <Play className="w-4 h-4 fill-current" />

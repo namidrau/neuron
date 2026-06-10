@@ -45,11 +45,69 @@ export const GERMAN_TEXTS = {
   mathTab: {
     title: "Mathematik 🧮",
     levelCount: "50 Level",
+    approximationLevelCount: "30 Level",
     gameTitle: "Target Digits",
     targetDigitsDesc: "Kombiniere die Zahlen auf dem Spielfeld, um die Zielzahl zu erreichen, bevor die Zeit abläuft.",
+    approximationTitle: "Punkt-Schätzer",
+    approximationDesc: "Schätze blitzschnell, wie viele Punkte du gesehen hast, bevor sie wieder verschwinden.",
     rushHourTitle: "Rush Hour",
     rushHourDesc: "Schiebe die Blöcke aus dem Weg, um das rote Auto zum Ausgang zu bringen.",
     selectLevelBtn: "Level auswählen"
+  },
+  approximation: {
+    back: "Zurück",
+    approximationTag: "Punkt-Schätzer",
+    selectLevelTitle: "Level auswählen.",
+    selectLevelDesc: "Trainiere dein Zahlengefühl. Punkte erscheinen nur kurz und du schätzt die Menge.",
+    endlessTitle: "Endless Modus",
+    endlessDesc: "Starte leicht. Jede richtige Antwort macht die nächste Runde schwerer. Ein Fehler setzt alles zurück.",
+    tutorial: {
+      title: "Willkommen beim Punkt-Schätzer 👇",
+      tabs: [
+         {
+           icon: "👁️",
+           title: "Kurz sehen",
+           desc: "Ein Punktefeld erscheint nur für wenige Sekunden. Präge dir die Menge ein, ohne einzeln zu zählen."
+         },
+         {
+           icon: "🔢",
+           title: "Grob schätzen",
+           desc: "Gib danach ein, wie viele Punkte ungefähr auf dem Feld waren. Je höher das Level, desto enger wird die Toleranz."
+         },
+         {
+           icon: "⚡",
+           title: "Mehr Chaos",
+           desc: "Spätere Level bringen Cluster, Bewegung, Blinken, verschiedene Größen, Farben und Ablenkungspunkte dazu."
+         }
+      ],
+      nextBtn: "Weiter",
+      startBtn: "Verstanden, Los geht's!"
+    },
+    game: {
+      level: "Level",
+      dots: "Punkte",
+      time: "Zeit",
+      tolerance: "Toleranz",
+      estimateTitle: "Wie viele Punkte waren es?",
+      compareTitle: "Welche Seite hatte mehr Punkte?",
+      estimatePlaceholder: "Deine Schätzung",
+      submit: "Prüfen",
+      left: "Links",
+      right: "Rechts",
+      replay: "Nochmal ansehen",
+      restart: "Neustart",
+      success: "Gutes Auge!",
+      miss: "Knapp daneben",
+      resultDesc: "Es waren {actual} Punkte. Deine Schätzung: {guess}.",
+      compareResultDesc: "{side} hatte mehr Punkte.",
+      acceptedRange: "Akzeptierter Bereich: {min} bis {max}",
+      nextLevel: "Nächstes Level",
+      nextRound: "Nächste Runde",
+      streak: "Serie",
+      best: "Bestwert",
+      resetHint: "Ein Fehler setzt die Serie zurück.",
+      backToMenu: "Zurück zum Menü"
+    }
   },
   rushHour: {
     back: "Zurück",
@@ -164,5 +222,48 @@ export const GERMAN_TEXTS = {
       backToMenu: "Zurück zum Menü",
       level: "Level"
     }
+  },
+  turingsGrid: {
+    back: "Zurück",
+    turingsGridTag: "Turing's Grid",
+    selectLevelTitle: "Level auswählen.",
+    selectLevelDesc: "Platziere die Nodes, ohne dass sie in der gleichen Reihe, Spalte oder direkt nebeneinander liegen.",
+    playLevelPrefix: "Spiele Level",
+    tutorial: {
+      title: "Willkommen zu Turing's Grid 👇",
+      tabs: [
+         {
+           icon: "🧠",
+           title: "Der Sinn des Spiels",
+           desc: "Turing's Grid trainiert dein logisches Denken. Du lernst, wie ein Computer zu arbeiten, indem du komplexe Constraints (Bedingungen) entschlüsselst und auf dem Raster anwendest."
+         },
+         {
+           icon: "🟩",
+           title: "Das Ziel",
+           desc: "Deine Aufgabe ist es, exakt die geforderte Anzahl an Nodes (blauen Knotenpunkten) sicher auf dem Spielfeld zu platzieren."
+         },
+         {
+           icon: "⛔",
+           title: "Sichtlinie & Nachbarn",
+           desc: "Nodes dürfen sich nicht in derselben Zeile oder Spalte befinden (Sichtlinie). Ausnahme: Eine Firewall blockiert die Sicht! Zudem dürfen sich Nodes niemals direkt berühren (auch nicht diagonal)."
+         },
+         {
+           icon: "♞",
+           title: "Der Springer (Schach)",
+           desc: "Achtung: Wie der Springer beim Schach, dürfen Nodes nicht in einem 'L'-Muster zueinander stehen (2 Felder geradeaus, 1 zur Seite). Das Raster ist tückisch!"
+         }
+      ],
+      nextBtn: "Weiter",
+      startBtn: "Verstanden, Los geht's!"
+    },
+    game: {
+      success: "Bedingungen erfüllt!",
+      levelSuccessDesc: "Level {level} erfolgreich gelöst.",
+      nextLevel: "Nächstes Level",
+      backToMenu: "Zurück zum Menü",
+      level: "Level",
+      restart: "Neustart"
+    }
   }
 };
+
